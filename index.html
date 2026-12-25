@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M Rizki, S.Kom — Data Science &amp; AI Engineer</title>
+  <meta name="description" content="Portofolio M Rizki, S.Kom — lulusan S1 Ilmu Komputer Universitas Bumigora, berfokus pada Data Science, AI/LLM, pengelolaan database, dan pengembangan sistem digital." />
+  <meta property="og:title" content="M Rizki, S.Kom — Data Science & AI Engineer" />
+  <meta property="og:description" content="Finalis 80 Besar Hackathon DIGDAYA Bank Indonesia. Berfokus pada data yang rapi, sistem web yang jelas, dan solusi berbasis AI." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23141413'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-size='32' font-style='italic' fill='%23F5F3EE'%3EMR%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#konten-utama" class="skip-link">Lewati ke konten utama</a>
+
+  <!-- Navigasi Atas -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#beranda" class="brand" aria-label="Beranda M Rizki">
+        <span class="brand-mark" aria-hidden="true">R.</span>
+        <span class="brand-text">M Rizki</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigasi utama">
+        <a href="#proyek" class="nav-link">Proyek</a>
+        <a href="#pengalaman" class="nav-link">Perjalanan</a>
+        <a href="#keahlian" class="nav-link">Keahlian</a>
+        <a href="#sertifikasi" class="nav-link">Sertifikasi</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Ganti tema terang atau gelap" title="Ganti tema">
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#kontak" class="btn-header">Hubungi</a>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Buka menu navigasi">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <nav aria-label="Navigasi seluler">
+        <a href="#proyek" class="mobile-link"><span>01</span>Proyek</a>
+        <a href="#pengalaman" class="mobile-link"><span>02</span>Perjalanan</a>
+        <a href="#keahlian" class="mobile-link"><span>03</span>Keahlian</a>
+        <a href="#sertifikasi" class="mobile-link"><span>04</span>Sertifikasi</a>
+        <a href="#kontak" class="mobile-link"><span>05</span>Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <!-- Hero Editorial -->
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-meta">
+            <span class="mono-tag">Banyumulek, NTB</span>
+            <span class="meta-sep" aria-hidden="true">/</span>
+            <span class="mono-tag">S1 Ilmu Komputer</span>
+          </div>
+
+          <h1 class="hero-title">
+            Merapikan data, membangun <em>sistem web</em>, dan merancang solusi berbasis AI.
+          </h1>
+
+          <p class="hero-lead">
+            Saya <strong>M Rizki, S.Kom</strong> — lulusan Universitas Bumigora Mataram dengan ketertarikan kuat pada
+            pengelolaan data, database relasional, machine learning, dan pengembangan aplikasi yang praktis dipakai.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#proyek" class="btn btn-primary">
+              <span>Lihat Karya Pilihan</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-secondary" data-copy="mriskiy423@gmail.com" data-copy-label="Email">
+              <span>Salin Email</span>
+            </button>
+          </div>
+
+          <dl class="hero-facts">
+            <div>
+              <dt>Peran Utama</dt>
+              <dd>Data Science &amp; AI Engineer</dd>
+            </div>
+            <div>
+              <dt>Pencapaian Terbaru</dt>
+              <dd>80 Besar DIGDAYA BI</dd>
+            </div>
+            <div>
+              <dt>Fokus Teknis</dt>
+              <dd>Python, SQL, Web &amp; LLM</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero-dossier" aria-label="Ringkasan profil">
+          <div class="dossier-photo-frame">
+            <!-- Untuk memakai foto pribadi Anda: simpan file di folder assets/foto.jpg -->
+            <img
+              src="assets/foto.jpg"
+              alt="Potret M Rizki, S.Kom"
+              class="dossier-photo is-loaded"
+              onerror="this.style.display='none'"
+            />
+            <div class="dossier-monogram" aria-hidden="true">
+              <span class="monogram-letters">MR</span>
+              <span class="monogram-caption">M Rizki, S.Kom</span>
+              <span class="monogram-sub">Lombok Barat · NTB</span>
+            </div>
+          </div>
+
+          <div class="dossier-body">
+            <div class="dossier-row">
+              <span class="dossier-label">Almamater</span>
+              <span class="dossier-value">Univ. Bumigora (2021–2025)</span>
+            </div>
+            <div class="dossier-row">
+              <span class="dossier-label">IPK Akhir</span>
+              <span class="dossier-value mono-num">3.66 / 4.00</span>
+            </div>
+            <div class="dossier-row">
+              <span class="dossier-label">Domisili</span>
+              <span class="dossier-value">Banyumulek, NTB 813362</span>
+            </div>
+            <div class="dossier-row">
+              <span class="dossier-label">Tautan</span>
+              <span class="dossier-links">
+                <a href="https://github.com/Riskiy890" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a href="https://www.linkedin.com/in/kiyri" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                <a href="https://wa.me/628996630232" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+              </span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Strip Angka Editorial -->
+    <section class="ledger-strip" aria-label="Sorotan pencapaian">
+      <div class="container ledger-grid">
+        <div class="ledger-cell">
+          <span class="ledger-num">5 Repo</span>
+          <span class="ledger-desc">Proyek Publik GitHub &amp;<br />Model Hugging Face</span>
+        </div>
+        <div class="ledger-cell">
+          <span class="ledger-num">Top 80</span>
+          <span class="ledger-desc">Tim Finalis Hackathon<br />DIGDAYA Bank Indonesia</span>
+        </div>
+        <div class="ledger-cell">
+          <span class="ledger-num">3.66</span>
+          <span class="ledger-desc">IPK S1 Ilmu Komputer<br />Universitas Bumigora</span>
+        </div>
+        <div class="ledger-cell">
+          <span class="ledger-num">6</span>
+          <span class="ledger-desc">Sertifikasi Teknis<br />Red Hat &amp; Dicoding</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyek Pilihan -->
+    <section class="section" id="proyek">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-index">01 / KARYA PILIHAN</span>
+            <h2 class="section-title">Proyek &amp; Studi Kasus</h2>
+          </div>
+          <p class="section-note">
+            Geser ke samping atau gunakan tombol panah untuk menelusuri 8 proyek LLM/RAG, Machine Learning, aplikasi web, dan digitalisasi UMKM.
+          </p>
+        </div>
+
+        <div class="projects-toolbar reveal">
+          <div class="filter-bar filter-inline" role="tablist" aria-label="Filter kategori proyek">
+            <button type="button" class="filter-btn is-active" data-project-filter="all" role="tab" aria-selected="true">Semua (8)</button>
+            <button type="button" class="filter-btn" data-project-filter="genai" role="tab" aria-selected="false">LLM &amp; GenAI (2)</button>
+            <button type="button" class="filter-btn" data-project-filter="ml" role="tab" aria-selected="false">Data &amp; ML (4)</button>
+            <button type="button" class="filter-btn" data-project-filter="produk" role="tab" aria-selected="false">Produk &amp; Web (2)</button>
+          </div>
+
+          <div class="carousel-controls" aria-label="Navigasi geser proyek">
+            <span class="carousel-counter mono-num" id="carouselCounter">01 / 08</span>
+            <button type="button" class="carousel-arrow" id="carouselPrev" aria-label="Geser proyek ke kiri">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5"></path>
+                <path d="m12 19-7-7 7-7"></path>
+              </svg>
+            </button>
+            <button type="button" class="carousel-arrow" id="carouselNext" aria-label="Geser proyek ke kanan">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="projects-track-wrap">
+          <div class="projects-list" id="projectsList" tabindex="0" aria-label="Daftar proyek dapat digeser ke samping">
+          <!-- Proyek 1: Hybrid RAG Legal Assistant -->
+          <article class="project-row reveal" data-category="genai" data-project-id="rag-hukum">
+            <div class="project-visual visual-rag" aria-hidden="true">
+              <div class="mock-window">
+                <div class="mock-topbar">
+                  <span class="mock-label">rag_legal_assistant.ipynb</span>
+                  <span class="mock-badge">Hybrid RAG</span>
+                </div>
+                <div class="mock-ml-body">
+                  <div class="mock-kpi-row mock-kpi-3">
+                    <div class="mock-kpi">
+                      <span class="k-label">Halaman PDF</span>
+                      <span class="k-val mono-num">1.949</span>
+                    </div>
+                    <div class="mock-kpi">
+                      <span class="k-label">Chunks</span>
+                      <span class="k-val mono-num">3.242</span>
+                    </div>
+                    <div class="mock-kpi">
+                      <span class="k-label">Rata-rata Doc</span>
+                      <span class="k-val mono-num">4.2</span>
+                    </div>
+                  </div>
+                  <div class="arch-flow">
+                    <span class="arch-node">4 Regulasi RI</span>
+                    <span class="arch-arrow">→</span>
+                    <span class="arch-node">bge-m3 + BM25</span>
+                    <span class="arch-arrow">→</span>
+                    <span class="arch-node is-accent">RRF + Filter</span>
+                    <span class="arch-arrow">→</span>
+                    <span class="arch-node">Llama 3.2 LoRA</span>
+                  </div>
+                  <div class="mock-doc-tags">
+                    <span>UU 6/2023</span>
+                    <span>PP 5/2021</span>
+                    <span>PP 35/2021</span>
+                    <span>PP 51/2023</span>
+                  </div>
+                </div>
+                <div class="mock-foot-note">FAISS · BM25Okapi · BAAI/bge-m3 · kiyri/llama32-legal-lora</div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta-top">
+                <span class="mono-date">Generative AI &amp; LLM</span>
+                <span class="tag-accent">RAG Pipeline</span>
+              </div>
+              <h3 class="project-title">Asisten Hukum Berbasis Hybrid RAG</h3>
+              <p class="project-subtitle">Pencarian Semantik &amp; Leksikal pada 4 Regulasi Indonesia</p>
+              <p class="project-summary">
+                Arsitektur <em>Retrieval-Augmented Generation</em> pada 1.949 halaman regulasi ketenagakerjaan &amp; Cipta Kerja (3.242 chunks). Menggabungkan pencarian vektor <strong>FAISS (BAAI/bge-m3)</strong>, <strong>BM25</strong>, <em>Weighted Reciprocal Rank Fusion</em>, filter metadata (kategori/tahun/dokumen), sitasi otomatis, serta generator <strong>Llama 3.2 3B + LoRA</strong>.
+              </p>
+              <ul class="project-tags" aria-label="Teknologi dan metode">
+                <li>LangChain &amp; FAISS</li>
+                <li>BAAI/bge-m3</li>
+                <li>BM25 + RRF</li>
+                <li>PEFT LoRA</li>
+              </ul>
+              <div class="project-links-row">
+                <button type="button" class="link-action open-project" data-project-id="rag-hukum">
+                  <span>Detail &amp; evaluasi</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </button>
+                <a href="https://github.com/Riskiy890/rag-hukum-indonesia" target="_blank" rel="noopener noreferrer" class="link-action link-action-accent">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyek 2: Fine-Tuning Llama 3.2 3B QLoRA -->
+          <article class="project-row reveal" data-category="genai" data-project-id="finetuning-llama">
+            <div class="project-visual visual-llm" aria-hidden="true">
+              <div class="mock-window">
+                <div class="mock-topbar">
+                  <span class="mock-label">kiyri/llama32-legal-lora</span>
+                  <span class="mock-badge">Hugging Face</span>
+                </div>
+                <div class="mock-ml-body">
+                  <div class="mock-kpi-row mock-kpi-3">
+                    <div class="mock-kpi">
+                      <span class="k-label">Dataset ID</span>
+                      <span class="k-val mono-num">49.969</span>
+                    </div>
+                    <div class="mock-kpi">
+                      <span class="k-label">Trainable</span>
+                      <span class="k-val mono-num">0.75%</span>
+                    </div>
+                    <div class="mock-kpi">
+                      <span class="k-label">Steps</span>
+                      <span class="k-val mono-num">800</span>
+                    </div>
+                  </div>
+                  <div class="lora-spec-list">
+                    <div class="lora-spec-row"><span>Base Model</span><span class="mono-num">Llama-3.2-3B-Instruct 4-bit</span></div>
+                    <div class="lora-spec-row"><span>LoRA Config</span><span class="mono-num">r=16 · alpha=16 · 7 modules</span></div>
+                    <div class="lora-spec-row"><span>Adapter Params</span><span class="mono-num">24.3M / 3.237B</span></div>
+                    <div class="lora-spec-row"><span>Optimizer</span><span class="mono-num">adamw_8bit · cosine · lr=2e-4</span></div>
+                  </div>
+                </div>
+                <div class="mock-foot-note">Unsloth · TRL SFTTrainer · Tesla T4 · LoRA &amp; Merged 16-bit</div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta-top">
+                <span class="mono-date">Generative AI &amp; LLM</span>
+                <span class="tag-accent">Published Model</span>
+              </div>
+              <h3 class="project-title">Fine-Tuning Llama 3.2 3B (QLoRA)</h3>
+              <p class="project-subtitle">Adaptasi Instruksi Bahasa Indonesia dengan Unsloth &amp; PEFT</p>
+              <p class="project-summary">
+                Melakukan <em>supervised fine-tuning</em> (SFT) pada <strong>Llama 3.2 3B Instruct (4-bit)</strong> menggunakan 49.969 pasangan instruksi dari <code>alpaca-gpt4-indonesian</code>. Memanfaatkan QLoRA efisien (hanya 0,75% parameter dilatih) di GPU Tesla T4, lalu dipublikasikan ke <strong>Hugging Face Hub</strong> sebagai adapter LoRA dan model <em>merged 16-bit</em>.
+              </p>
+              <ul class="project-tags" aria-label="Teknologi dan metode">
+                <li>Unsloth &amp; TRL</li>
+                <li>QLoRA / PEFT</li>
+                <li>Hugging Face Hub</li>
+                <li>PyTorch</li>
+              </ul>
+              <div class="project-links-row">
+                <button type="button" class="link-action open-project" data-project-id="finetuning-llama">
+                  <span>Detail model</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </button>
+                <a href="https://huggingface.co/kiyri/llama32-legal-lora" target="_blank" rel="noopener noreferrer" class="link-action link-action-accent">Hugging Face ↗</a>
+                <a href="https://github.com/Riskiy890/llama32-qlora-indonesian" target="_blank" rel="noopener noreferrer" class="link-action">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyek 3: Skripsi SARIMA vs Prophet -->
+          <article class="project-row reveal" data-category="ml" data-project-id="sarima-prophet">
+            <div class="project-visual visual-ml" aria-hidden="true">
+              <div class="mock-window">
+                <div class="mock-topbar">
+                  <span class="mock-label">skripsi / sarima-vs-prophet.ipynb</span>
+                  <span class="mock-badge">4.126 Data</span>
+                </div>
+                <div class="mock-ml-body">
+                  <div class="mock-kpi-row mock-kpi-3">
+                    <div class="mock-kpi">
+                      <span class="k-label">Transaksi</span>
+                      <span class="k-val mono-num">4.126</span>
+                    </div>
+                    <div class="mock-kpi">
+                      <span class="k-label">Game</span>
+                      <span class="k-val mono-num">5</span>
+                    </div>
+                    <div class="mock-kpi">
+                      <span class="k-label">Uji ADF</span>
+                      <span class="k-val mono-num">p&lt;0.001</span>
+                    </div>
+                  </div>
+
+                  <div class="ml-compare-list">
+                    <div class="ml-metric-block">
+                      <div class="ml-metric-head">
+                        <span>RMSE <em>(lebih rendah lebih baik)</em></span>
+                      </div>
+                      <div class="ml-bar-row">
+                        <span class="ml-model-name">SARIMA</span>
+                        <div class="ml-bar-track"><i class="is-best" style="width: 79%"></i></div>
+                        <span class="ml-score mono-num is-best">0.9514</span>
+                      </div>
+                      <div class="ml-bar-row">
+                        <span class="ml-model-name">Prophet</span>
+                        <div class="ml-bar-track"><i style="width: 89%"></i></div>
+                        <span class="ml-score mono-num">1.0679</span>
+                      </div>
+                    </div>
+
+                    <div class="ml-metric-block">
+                      <div class="ml-metric-head">
+                        <span>MAE <em>(lebih rendah lebih baik)</em></span>
+                      </div>
+                      <div class="ml-bar-row">
+                        <span class="ml-model-name">SARIMA</span>
+                        <div class="ml-bar-track"><i style="width: 61%"></i></div>
+                        <span class="ml-score mono-num">0.7347</span>
+                      </div>
+                      <div class="ml-bar-row">
+                        <span class="ml-model-name">Prophet</span>
+                        <div class="ml-bar-track"><i class="is-best" style="width: 59%"></i></div>
+                        <span class="ml-score mono-num is-best">0.7054</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="mock-foot-note">Jan 2022 – Sep 2024 · Split 70/30 · Python, Statsmodels &amp; Prophet</div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta-top">
+                <span class="mono-date">April 2025 · Skripsi S1 Ilmu Komputer</span>
+                <span class="tag-accent">Time Series ML</span>
+              </div>
+              <h3 class="project-title">Peramalan Penjualan Top Up Game: SARIMA vs Prophet</h3>
+              <p class="project-subtitle">Studi Komparasi Model Deret Waktu pada 5 Kategori Game</p>
+              <p class="project-summary">
+                Penelitian skripsi yang menganalisis 4.126 transaksi sukses (Januari 2022 – September 2024) dari layanan top up game untuk membandingkan kinerja peramalan <strong>SARIMA(1,1,1)×(1,1,1,12)</strong> dan <strong>Prophet</strong>, lengkap dengan prediksi 30 hari ke depan per kategori game.
+              </p>
+              <ul class="project-tags" aria-label="Teknologi dan metode">
+                <li>Python &amp; Pandas</li>
+                <li>SARIMAX</li>
+                <li>Prophet</li>
+                <li>RMSE / MAE</li>
+              </ul>
+              <div class="project-links-row">
+                <button type="button" class="link-action open-project" data-project-id="sarima-prophet">
+                  <span>Detail &amp; grafik</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </button>
+                <a href="https://github.com/Riskiy890/sarima-prophet-game-sales" target="_blank" rel="noopener noreferrer" class="link-action link-action-accent">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyek 2: Sistem Rekomendasi Film -->
+          <article class="project-row reveal" data-category="ml" data-project-id="rekomendasi-film">
+            <div class="project-visual visual-recsys" aria-hidden="true">
+              <div class="mock-window">
+                <div class="mock-topbar">
+                  <span class="mock-label">rekomendasi_film.ipynb</span>
+                  <span class="mock-badge">TensorFlow</span>
+                </div>
+                <div class="mock-ml-body">
+                  <div class="mock-kpi-row mock-kpi-3">
+                    <div class="mock-kpi">
+                      <span class="k-label">User Unik</span>
+                      <span class="k-val mono-num">671</span>
+                    </div>
+                    <div class="mock-kpi">
+                      <span class="k-label">Film CF</span>
+                      <span class="k-val mono-num">2.800</span>
+                    </div>
+                    <div class="mock-kpi">
+                      <span class="k-label">Epoch</span>
+                      <span class="k-val mono-num">15</span>
+                    </div>
+                  </div>
+
+                  <div class="recsys-split">
+                    <div class="recsys-item">
+                      <span class="recsys-tag">Content-Based Filtering</span>
+                      <strong>Precision@5: <span class="mono-num">100%</span></strong>
+                      <span class="recsys-sub">TF-IDF · 10.000 film · Cosine Similarity</span>
+                    </div>
+                    <div class="recsys-item">
+                      <span class="recsys-tag">Collaborative Filtering</span>
+                      <strong>Val RMSE: <span class="mono-num">0.2118</span></strong>
+                      <span class="recsys-sub">RecommenderNet · Train RMSE 0.1985</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="mock-foot-note">The Movies Dataset · 100.004 rating · Keras &amp; Scikit-learn</div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta-top">
+                <span class="mono-date">Machine Learning Terapan</span>
+                <span class="tag-accent">Deep Learning</span>
+              </div>
+              <h3 class="project-title">Sistem Rekomendasi Film</h3>
+              <p class="project-subtitle">Content-Based Filtering &amp; RecommenderNet (TensorFlow)</p>
+              <p class="project-summary">
+                Membangun sistem rekomendasi film dengan dua pendekatan sekaligus pada <em>The Movies Dataset</em>: kemiripan genre berbasis <strong>TF-IDF &amp; Cosine Similarity</strong> (Precision@5 100% pada sampel <em>Toy Story</em>) serta jaringan neural <strong>RecommenderNet</strong> untuk memprediksi rating pengguna (Val RMSE 0.2118).
+              </p>
+              <ul class="project-tags" aria-label="Teknologi dan metode">
+                <li>TensorFlow / Keras</li>
+                <li>TF-IDF &amp; Cosine</li>
+                <li>RecommenderNet</li>
+                <li>Evaluation RMSE</li>
+              </ul>
+              <div class="project-links-row">
+                <button type="button" class="link-action open-project" data-project-id="rekomendasi-film">
+                  <span>Detail &amp; kurva RMSE</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </button>
+                <a href="https://github.com/Riskiy890/movie-recommender-hybrid" target="_blank" rel="noopener noreferrer" class="link-action link-action-accent">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyek 5: Prediksi Biaya Asuransi Medis -->
+          <article class="project-row reveal" data-category="ml" data-project-id="prediksi-asuransi">
+            <div class="project-visual visual-ins" aria-hidden="true">
+              <div class="mock-window">
+                <div class="mock-topbar">
+                  <span class="mock-label">proyek_pertama_ml.py</span>
+                  <span class="mock-badge">R² 0.9018</span>
+                </div>
+                <div class="mock-ml-body">
+                  <div class="mock-kpi-row mock-kpi-3">
+                    <div class="mock-kpi">
+                      <span class="k-label">Data Bersih</span>
+                      <span class="k-val mono-num">1.337</span>
+                    </div>
+                    <div class="mock-kpi">
+                      <span class="k-label">CV Fold</span>
+                      <span class="k-val mono-num">5-Fold</span>
+                    </div>
+                    <div class="mock-kpi">
+                      <span class="k-label">RMSE Uji</span>
+                      <span class="k-val mono-num">$4.247</span>
+                    </div>
+                  </div>
+                  <div class="mock-bars">
+                    <div class="mock-bar-line"><span>smoker_yes</span><i style="width: 92%"></i></div>
+                    <div class="mock-bar-line"><span>bmi (indeks)</span><i style="width: 56%"></i></div>
+                    <div class="mock-bar-line"><span>age (usia)</span><i style="width: 44%"></i></div>
+                  </div>
+                </div>
+                <div class="mock-foot-note">Random Forest vs Gradient Boosting · GridSearchCV 5-Fold</div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta-top">
+                <span class="mono-date">Machine Learning · Regresi</span>
+                <span class="tag-subtle">Scikit-learn</span>
+              </div>
+              <h3 class="project-title">Prediksi Biaya Asuransi Medis</h3>
+              <p class="project-subtitle">Ensemble Regression &amp; Hyperparameter Tuning (GridSearchCV)</p>
+              <p class="project-summary">
+                Membangun model estimasi tagihan biaya medis (<code>insurance.csv</code>, 1.337 baris bersih) menggunakan <code>ColumnTransformer</code> (StandardScaler &amp; OneHotEncoder). Membandingkan baseline Random Forest dan Gradient Boosting hingga model <strong>Gradient Boosting (Tuned)</strong> meraih skor <strong>R² 0.9018</strong> dan RMSE <strong>$4.247,02</strong>.
+              </p>
+              <ul class="project-tags" aria-label="Teknologi dan metode">
+                <li>Gradient Boosting</li>
+                <li>Random Forest</li>
+                <li>GridSearchCV</li>
+                <li>Feature Importance</li>
+              </ul>
+              <div class="project-links-row">
+                <button type="button" class="link-action open-project" data-project-id="prediksi-asuransi">
+                  <span>Detail tuning</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </button>
+                <a href="https://github.com/Riskiy890/medical-insurance-regression" target="_blank" rel="noopener noreferrer" class="link-action link-action-accent">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyek 6: UMKMAssist -->
+          <article class="project-row reveal" data-category="produk" data-project-id="umkmassist">
+            <div class="project-visual visual-umkm" aria-hidden="true">
+              <div class="mock-window">
+                <div class="mock-topbar">
+                  <span class="mock-label">umkmassist / ringkasan-usaha</span>
+                  <span class="mock-badge">Finalis BI</span>
+                </div>
+                <div class="mock-umkm-body">
+                  <div class="mock-kpi-row">
+                    <div class="mock-kpi">
+                      <span class="k-label">Fokus Program</span>
+                      <span class="k-val">Digitalisasi</span>
+                    </div>
+                    <div class="mock-kpi">
+                      <span class="k-label">Seleksi Nasional</span>
+                      <span class="k-val">80 Finalis</span>
+                    </div>
+                  </div>
+                  <div class="mock-bars">
+                    <div class="mock-bar-line"><span>Konsep &amp; Riset</span><i style="width: 88%"></i></div>
+                    <div class="mock-bar-line"><span>Alur Fitur</span><i style="width: 76%"></i></div>
+                    <div class="mock-bar-line"><span>Solusi Teknis</span><i style="width: 82%"></i></div>
+                  </div>
+                  <div class="mock-foot-note">Hackathon DIGDAYA · Bank Indonesia · 2026</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta-top">
+                <span class="mono-date">Februari 2026 – September 2026</span>
+                <span class="tag-accent">80 Tim Finalis</span>
+              </div>
+              <h3 class="project-title">UMKMAssist</h3>
+              <p class="project-subtitle">Hackathon DIGDAYA Bank Indonesia</p>
+              <p class="project-summary">
+                Solusi digital yang dirancang untuk mempercepat proses digitalisasi dan pengembangan UMKM. Berperan dalam perumusan konsep, perancangan fitur utama, serta penyusunan arsitektur solusi berbasis teknologi hingga menembus 80 tim finalis.
+              </p>
+              <ul class="project-tags" aria-label="Peran dan fokus">
+                <li>Konsep Produk</li>
+                <li>Pengembangan Fitur</li>
+                <li>Solusi Digital UMKM</li>
+              </ul>
+              <button type="button" class="link-action open-project" data-project-id="umkmassist">
+                <span>Baca detail proyek</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Proyek 7: DASS-21 -->
+          <article class="project-row reveal" data-category="produk" data-project-id="dass21">
+            <div class="project-visual visual-dass" aria-hidden="true">
+              <div class="mock-window">
+                <div class="mock-topbar">
+                  <span class="mock-label">mindcare.kiyri.my.id</span>
+                  <span class="mock-badge">Live Demo</span>
+                </div>
+                <div class="mock-dass-body">
+                  <div class="dass-scale-row">
+                    <span>Depresi</span>
+                    <div class="dass-track">
+                      <span class="seg-1"></span>
+                      <span class="seg-2"></span>
+                      <span class="seg-3 is-active"></span>
+                      <span class="seg-4"></span>
+                      <span class="seg-5"></span>
+                    </div>
+                  </div>
+                  <div class="dass-scale-row">
+                    <span>Kecemasan</span>
+                    <div class="dass-track">
+                      <span class="seg-1"></span>
+                      <span class="seg-2 is-active"></span>
+                      <span class="seg-3"></span>
+                      <span class="seg-4"></span>
+                      <span class="seg-5"></span>
+                    </div>
+                  </div>
+                  <div class="dass-scale-row">
+                    <span>Stres</span>
+                    <div class="dass-track">
+                      <span class="seg-1"></span>
+                      <span class="seg-2"></span>
+                      <span class="seg-3"></span>
+                      <span class="seg-4 is-active"></span>
+                      <span class="seg-5"></span>
+                    </div>
+                  </div>
+                  <div class="dass-legend">
+                    <span>Normal</span>
+                    <span>Ringan</span>
+                    <span>Sedang</span>
+                    <span>Berat</span>
+                    <span>Sangat Berat</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta-top">
+                <span class="mono-date">September 2026 – Oktober 2026</span>
+                <span class="tag-subtle">Web Developer</span>
+              </div>
+              <h3 class="project-title">MindScore — Skrining Kesehatan Mental</h3>
+              <p class="project-subtitle">Diagnosa &amp; Auto-Scoring Berbasis Instrumen DASS-21</p>
+              <p class="project-summary">
+                Aplikasi web interaktif untuk membantu pengguna mengenali tingkat gejala depresi, kecemasan, dan stres secara mandiri. Dilengkapi sistem pengolahan jawaban otomatis, perhitungan skor sesuai standar DASS-21, serta antarmuka yang tenang dan mudah dipahami.
+              </p>
+              <ul class="project-tags" aria-label="Peran dan fokus">
+                <li>Pengolahan Skor DASS-21</li>
+                <li>Antarmuka Interaktif</li>
+                <li>Project Development</li>
+              </ul>
+              <div class="project-links-row">
+                <button type="button" class="link-action open-project" data-project-id="dass21">
+                  <span>Baca detail &amp; simulasi skala</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </button>
+                <a href="https://mindcare.kiyri.my.id/" target="_blank" rel="noopener noreferrer" class="link-action link-action-accent">
+                  <span>Buka Live Demo ↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyek 4: Susu Kurma -->
+          <article class="project-row reveal" data-category="ml" data-project-id="susukurma">
+            <div class="project-visual visual-sheet" aria-hidden="true">
+              <div class="mock-window">
+                <div class="mock-topbar">
+                  <span class="mock-label">rekap-penjualan.xlsx</span>
+                  <span class="mock-badge mock-badge-neutral">Terstruktur</span>
+                </div>
+                <table class="mock-table">
+                  <thead>
+                    <tr>
+                      <th>Kolom</th>
+                      <th>Fungsi</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Tanggal</td>
+                      <td>Urutan transaksi</td>
+                      <td>Valid</td>
+                    </tr>
+                    <tr>
+                      <td>Pencatatan</td>
+                      <td>Input harian Excel</td>
+                      <td>Rapi</td>
+                    </tr>
+                    <tr>
+                      <td>Rekapitulasi</td>
+                      <td>Laporan berkala</td>
+                      <td>Siap</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <div class="mock-foot-note">Administrasi &amp; Validasi Data · Agu 2025 – Apr 2026</div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta-top">
+                <span class="mono-date">Agustus 2025 – April 2026</span>
+                <span class="tag-subtle">Data Entry &amp; Admin</span>
+              </div>
+              <h3 class="project-title">Pengelolaan Data Penjualan Susu Kurma</h3>
+              <p class="project-subtitle">Pencatatan &amp; Rekapitulasi Transaksi</p>
+              <p class="project-summary">
+                Menyusun alur pencatatan dan rekapitulasi penjualan harian secara terstruktur menggunakan Microsoft Excel. Berfokus pada konsistensi input, pengecekan akurasi data transaksi, serta pelaporan berkala untuk memantau performa penjualan.
+              </p>
+              <ul class="project-tags" aria-label="Peran dan fokus">
+                <li>Microsoft Excel</li>
+                <li>Validasi Data</li>
+                <li>Pelaporan Penjualan</li>
+              </ul>
+              <div class="project-links-row">
+                <button type="button" class="link-action open-project" data-project-id="susukurma">
+                  <span>Baca detail proyek</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+          </div>
+          <div class="carousel-progress" aria-hidden="true">
+            <span class="carousel-progress-bar" id="carouselProgressBar"></span>
+          </div>
+          <p class="carousel-hint mono-num">← Geser atau drag kartu untuk melihat proyek lainnya →</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Perjalanan (Pengalaman & Pendidikan) -->
+    <section class="section section-tinted" id="pengalaman">
+      <div class="container split-layout">
+        <div class="split-aside">
+          <span class="section-index">02 / REKAM JEJAK</span>
+          <h2 class="section-title">Pengalaman &amp; Pendidikan</h2>
+          <p class="section-note">
+            Kombinasi pengalaman pengelolaan data instansi pemerintahan, koordinasi pengembangan aplikasi, serta operasional layanan digital mandiri.
+          </p>
+
+          <div class="vertical-tabs" role="tablist" aria-label="Filter riwayat">
+            <button type="button" class="vtab is-active" data-timeline-filter="pengalaman" role="tab" aria-selected="true">
+              <span>Pengalaman Kerja</span>
+              <span class="vtab-count">04</span>
+            </button>
+            <button type="button" class="vtab" data-timeline-filter="pendidikan" role="tab" aria-selected="false">
+              <span>Pendidikan</span>
+              <span class="vtab-count">02</span>
+            </button>
+            <button type="button" class="vtab" data-timeline-filter="semua" role="tab" aria-selected="false">
+              <span>Tampilkan Semua</span>
+              <span class="vtab-count">06</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="timeline-list" id="timelineList">
+          <!-- Pengalaman -->
+          <article class="timeline-item reveal" data-kind="pengalaman">
+            <div class="timeline-period">Apr 2019 — Sekarang</div>
+            <div class="timeline-detail">
+              <h3 class="timeline-role">Pengelola Website Top Up Game</h3>
+              <p class="timeline-org">Operasional Mandiri</p>
+              <ul class="timeline-points">
+                <li>Mengelola operasional harian website serta alur layanan transaksi top up game secara mandiri.</li>
+                <li>Memantau pesanan pelanggan, memverifikasi transaksi, dan memastikan layanan berjalan stabil.</li>
+                <li>Menangani pertanyaan maupun kendala pelanggan secara responsif untuk menjaga kualitas layanan.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" data-kind="pengalaman">
+            <div class="timeline-period">Des 2024 — Mei 2025</div>
+            <div class="timeline-detail">
+              <h3 class="timeline-role">Project Manager — Aplikasi My Psikolog</h3>
+              <p class="timeline-org">Pengembangan Produk Digital</p>
+              <ul class="timeline-points">
+                <li>Mengkoordinasikan tim dalam tahap perencanaan dan pelaksanaan pengembangan aplikasi My Psikolog.</li>
+                <li>Mengatur pembagian tugas, timeline kerja, serta memantau progres mingguan proyek.</li>
+                <li>Memastikan hasil pengembangan selaras dengan kebutuhan pengguna dan target yang disepakati.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" data-kind="pengalaman">
+            <div class="timeline-period">Sep 2024 — Jun 2025</div>
+            <div class="timeline-detail">
+              <h3 class="timeline-role">Social Media Manager</h3>
+              <p class="timeline-org">PT Biro Dinamika Psikologis</p>
+              <ul class="timeline-points">
+                <li>Berperan mengelola kanal media sosial dan mendukung aktivitas komunikasi digital perusahaan.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" data-kind="pengalaman">
+            <div class="timeline-period">Jul 2024 — Sep 2024</div>
+            <div class="timeline-detail">
+              <h3 class="timeline-role">Magang — Pengelolaan Data Rehabilitasi</h3>
+              <p class="timeline-org">Badan Narkotika Nasional (BNN)</p>
+              <ul class="timeline-points">
+                <li>Melakukan input dan pengelolaan data rehabilitasi penyalahguna narkotika secara sistematis.</li>
+                <li>Memeriksa serta memperbarui data administrasi klien guna menjaga keakuratan informasi.</li>
+                <li>Membantu pengarsipan dan penataan dokumen terkait seluruh rangkaian kegiatan rehabilitasi.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Pendidikan -->
+          <article class="timeline-item reveal is-hidden" data-kind="pendidikan">
+            <div class="timeline-period">2021 — 2025</div>
+            <div class="timeline-detail">
+              <h3 class="timeline-role">S1 Ilmu Komputer</h3>
+              <p class="timeline-org">Universitas Bumigora Mataram</p>
+              <p class="timeline-score">IPK Akhir: <span class="mono-num">3.66 / 4.00</span></p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal is-hidden" data-kind="pendidikan">
+            <div class="timeline-period">2018 — 2021</div>
+            <div class="timeline-detail">
+              <h3 class="timeline-role">Jurusan IPA</h3>
+              <p class="timeline-org">MAN 1 Lombok Barat</p>
+              <p class="timeline-score">Nilai Rata-rata: <span class="mono-num">84 / 100</span></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Keahlian -->
+    <section class="section" id="keahlian">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-index">03 / KAPABILITAS</span>
+            <h2 class="section-title">Keahlian &amp; Perangkat Kerja</h2>
+          </div>
+          <p class="section-note">
+            Daftar kemampuan yang dibangun melalui studi Ilmu Komputer, pengalaman kerja langsung, dan sertifikasi terverifikasi.
+          </p>
+        </div>
+
+        <div class="skills-grid reveal">
+          <div class="skill-col">
+            <span class="skill-num">01</span>
+            <h3 class="skill-heading">Data &amp; AI</h3>
+            <ul class="skill-items">
+              <li>LLM &amp; Generative AI (QLoRA, Unsloth)</li>
+              <li>Hybrid RAG (FAISS, BM25, bge-m3)</li>
+              <li>Python, Scikit-learn &amp; TensorFlow</li>
+              <li>Time Series (SARIMA, Prophet)</li>
+            </ul>
+          </div>
+
+          <div class="skill-col">
+            <span class="skill-num">02</span>
+            <h3 class="skill-heading">Database &amp; Kontainer</h3>
+            <ul class="skill-items">
+              <li>MySQL</li>
+              <li>PostgreSQL</li>
+              <li>Supabase</li>
+              <li>Podman &amp; Containers (DO188)</li>
+            </ul>
+          </div>
+
+          <div class="skill-col">
+            <span class="skill-num">03</span>
+            <h3 class="skill-heading">Administrasi &amp; Proyek</h3>
+            <ul class="skill-items">
+              <li>Microsoft Excel &amp; Pelaporan</li>
+              <li>Microsoft Word &amp; PowerPoint</li>
+              <li>Manajemen Timeline &amp; Tim</li>
+              <li>Pengarsipan &amp; Validasi Data</li>
+            </ul>
+          </div>
+
+          <div class="skill-col">
+            <span class="skill-num">04</span>
+            <h3 class="skill-heading">Desain &amp; Komunikasi</h3>
+            <ul class="skill-items">
+              <li>Canva</li>
+              <li>CapCut</li>
+              <li>Komunikasi Layanan Pelanggan</li>
+              <li>Pengelolaan Kanal Digital</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sertifikasi -->
+    <section class="section section-tinted" id="sertifikasi">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-index">04 / KREDENSIAL</span>
+            <h2 class="section-title">Sertifikasi &amp; Pelatihan</h2>
+          </div>
+          <div class="filter-bar filter-inline" role="tablist" aria-label="Filter penerbit sertifikat">
+            <button type="button" class="filter-btn is-active" data-cert-filter="all" role="tab" aria-selected="true">Semua (6)</button>
+            <button type="button" class="filter-btn" data-cert-filter="dicoding" role="tab" aria-selected="false">Dicoding (5)</button>
+            <button type="button" class="filter-btn" data-cert-filter="redhat" role="tab" aria-selected="false">Red Hat (1)</button>
+          </div>
+        </div>
+
+        <div class="cert-ledger reveal" id="certLedger">
+          <div class="cert-row cert-head" aria-hidden="true">
+            <span>No</span>
+            <span>Judul Sertifikasi</span>
+            <span>Penerbit</span>
+            <span>ID / Verifikasi</span>
+          </div>
+
+          <div class="cert-row" data-issuer="redhat">
+            <span class="cert-idx">01</span>
+            <span class="cert-name">Red Hat OpenShift Development I: Introduction to Containers with Podman (DO188)</span>
+            <span class="cert-issuer"><span class="issuer-pill">Red Hat</span></span>
+            <span class="cert-code mono-num">DO188</span>
+          </div>
+
+          <a class="cert-row cert-link" data-issuer="dicoding" href="https://www.dicoding.com/certificates/N9ZONWMMYXG5" target="_blank" rel="noopener noreferrer">
+            <span class="cert-idx">02</span>
+            <span class="cert-name">Pengembangan Generative AI berbasis LLM</span>
+            <span class="cert-issuer"><span class="issuer-pill">Dicoding</span></span>
+            <span class="cert-code mono-num">N9ZONWMMYXG5 <span aria-hidden="true">↗</span></span>
+          </a>
+
+          <a class="cert-row cert-link" data-issuer="dicoding" href="https://www.dicoding.com/certificates/1RXYD006MXVM" target="_blank" rel="noopener noreferrer">
+            <span class="cert-idx">03</span>
+            <span class="cert-name">Machine Learning Terapan</span>
+            <span class="cert-issuer"><span class="issuer-pill">Dicoding</span></span>
+            <span class="cert-code mono-num">1RXYD006MXVM <span aria-hidden="true">↗</span></span>
+          </a>
+
+          <a class="cert-row cert-link" data-issuer="dicoding" href="https://www.dicoding.com/certificates/ERZRLNLJ2ZYV" target="_blank" rel="noopener noreferrer">
+            <span class="cert-idx">04</span>
+            <span class="cert-name">Belajar Dasar Data Science</span>
+            <span class="cert-issuer"><span class="issuer-pill">Dicoding</span></span>
+            <span class="cert-code mono-num">ERZRLNLJ2ZYV <span aria-hidden="true">↗</span></span>
+          </a>
+
+          <a class="cert-row cert-link" data-issuer="dicoding" href="https://www.dicoding.com/certificates/2VX30V7JNXYQ" target="_blank" rel="noopener noreferrer">
+            <span class="cert-idx">05</span>
+            <span class="cert-name">Memulai Pemrograman dengan Python</span>
+            <span class="cert-issuer"><span class="issuer-pill">Dicoding</span></span>
+            <span class="cert-code mono-num">2VX30V7JNXYQ <span aria-hidden="true">↗</span></span>
+          </a>
+
+          <a class="cert-row cert-link" data-issuer="dicoding" href="https://www.dicoding.com/certificates/ERZRLRR6NZYV" target="_blank" rel="noopener noreferrer">
+            <span class="cert-idx">06</span>
+            <span class="cert-name">Belajar Dasar Manajemen Proyek</span>
+            <span class="cert-issuer"><span class="issuer-pill">Dicoding</span></span>
+            <span class="cert-code mono-num">ERZRLRR6NZYV <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section class="section contact-section" id="kontak">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <span class="section-index">05 / KONTAK</span>
+          <h2 class="contact-title">Mari berdiskusi tentang proyek atau peluang kerja.</h2>
+          <p class="contact-lead">
+            Terbuka untuk kesempatan di bidang Data Science, AI, pengelolaan database, administrasi data, maupun kolaborasi pengembangan aplikasi web.
+          </p>
+
+          <ul class="contact-list">
+            <li>
+              <span class="c-label">Email</span>
+              <div class="c-val-group">
+                <a href="mailto:mriskiy423@gmail.com" class="c-value">mriskiy423@gmail.com</a>
+                <button type="button" class="mini-copy" data-copy="mriskiy423@gmail.com" data-copy-label="Email">Salin</button>
+              </div>
+            </li>
+            <li>
+              <span class="c-label">WhatsApp</span>
+              <div class="c-val-group">
+                <a href="https://wa.me/628996630232" target="_blank" rel="noopener noreferrer" class="c-value">+62 899-6630-232</a>
+                <button type="button" class="mini-copy" data-copy="+628996630232" data-copy-label="Nomor telepon">Salin</button>
+              </div>
+            </li>
+            <li>
+              <span class="c-label">GitHub</span>
+              <div class="c-val-group">
+                <a href="https://github.com/Riskiy890" target="_blank" rel="noopener noreferrer" class="c-value">github.com/Riskiy890 ↗</a>
+              </div>
+            </li>
+            <li>
+              <span class="c-label">LinkedIn</span>
+              <div class="c-val-group">
+                <a href="https://www.linkedin.com/in/kiyri" target="_blank" rel="noopener noreferrer" class="c-value">linkedin.com/in/kiyri ↗</a>
+              </div>
+            </li>
+            <li>
+              <span class="c-label">Lokasi</span>
+              <span class="c-value">Banyumulek, Lombok Barat, NTB 813362</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <p class="form-heading">Kirim pesan cepat</p>
+          <p class="form-sub">Pesan akan langsung diarahkan ke WhatsApp atau aplikasi email Anda.</p>
+
+          <div class="field">
+            <label for="senderName">Nama</label>
+            <input type="text" id="senderName" name="senderName" placeholder="Nama lengkap atau perusahaan" required />
+          </div>
+
+          <div class="field">
+            <label for="senderTopic">Topik</label>
+            <select id="senderTopic" name="senderTopic">
+              <option value="Peluang Kerja / Magang">Peluang Kerja / Magang</option>
+              <option value="Kolaborasi Proyek">Kolaborasi Proyek</option>
+              <option value="Pengelolaan Data / Sistem Web">Pengelolaan Data / Sistem Web</option>
+              <option value="Diskusi Lainnya">Diskusi Lainnya</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="senderMessage">Pesan</label>
+            <textarea id="senderMessage" name="senderMessage" rows="4" placeholder="Ceritakan singkat kebutuhan atau posisi yang ingin didiskusikan..." required></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" data-channel="whatsapp">Kirim via WhatsApp</button>
+            <button type="submit" class="btn btn-secondary" data-channel="email">Buka Email</button>
+          </div>
+          <p class="form-error" id="formError" role="alert" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© <span id="currentYear">2026</span> M Rizki, S.Kom · Banyumulek, NTB.</p>
+      <div class="footer-links">
+        <a href="#beranda">Kembali ke atas ↑</a>
+        <a href="https://github.com/Riskiy890" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/kiyri" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:mriskiy423@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Studi Kasus Proyek -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel" role="document">
+      <div class="modal-header">
+        <div>
+          <span class="mono-date" id="modalDate"></span>
+          <h2 class="modal-title" id="modalTitle"></h2>
+          <p class="modal-subtitle" id="modalSubtitle"></p>
+        </div>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Tutup detail proyek">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body" id="modalBody"></div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary btn-sm" id="modalPrev">← Sebelumnya</button>
+        <span class="modal-counter mono-num" id="modalCounter">1 / 3</span>
+        <button type="button" class="btn btn-secondary btn-sm" id="modalNext">Berikutnya →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notifikasi -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

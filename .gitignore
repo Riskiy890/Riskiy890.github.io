@@ -1,0 +1,5 @@
+assets/foto-asli.jpg
+.DS_Store
+Thumbs.db
+.env
+*.log
